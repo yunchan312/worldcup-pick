@@ -1,0 +1,2394 @@
+[
+ {
+  "id": "m001",
+  "no": 1,
+  "stage": "A조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Mexico",
+   "ko": "멕시코",
+   "flag": "🇲🇽",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "South Africa",
+   "ko": "남아공",
+   "flag": "🇿🇦",
+   "tbd": false
+  },
+  "ground": "멕시코시티",
+  "groundRaw": "Mexico City",
+  "kickoff": "2026-06-11T19:00:00.000Z"
+ },
+ {
+  "id": "m002",
+  "no": 2,
+  "stage": "A조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": true,
+  "team1": {
+   "raw": "South Korea",
+   "ko": "대한민국",
+   "flag": "🇰🇷",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Czech Republic",
+   "ko": "체코",
+   "flag": "🇨🇿",
+   "tbd": false
+  },
+  "ground": "과달라하라",
+  "groundRaw": "Guadalajara (Zapopan)",
+  "kickoff": "2026-06-12T02:00:00.000Z"
+ },
+ {
+  "id": "m003",
+  "no": 3,
+  "stage": "A조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Czech Republic",
+   "ko": "체코",
+   "flag": "🇨🇿",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "South Africa",
+   "ko": "남아공",
+   "flag": "🇿🇦",
+   "tbd": false
+  },
+  "ground": "애틀랜타",
+  "groundRaw": "Atlanta",
+  "kickoff": "2026-06-18T16:00:00.000Z"
+ },
+ {
+  "id": "m004",
+  "no": 4,
+  "stage": "A조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": true,
+  "team1": {
+   "raw": "Mexico",
+   "ko": "멕시코",
+   "flag": "🇲🇽",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "South Korea",
+   "ko": "대한민국",
+   "flag": "🇰🇷",
+   "tbd": false
+  },
+  "ground": "과달라하라",
+  "groundRaw": "Guadalajara (Zapopan)",
+  "kickoff": "2026-06-19T01:00:00.000Z"
+ },
+ {
+  "id": "m005",
+  "no": 5,
+  "stage": "A조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Czech Republic",
+   "ko": "체코",
+   "flag": "🇨🇿",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Mexico",
+   "ko": "멕시코",
+   "flag": "🇲🇽",
+   "tbd": false
+  },
+  "ground": "멕시코시티",
+  "groundRaw": "Mexico City",
+  "kickoff": "2026-06-25T01:00:00.000Z"
+ },
+ {
+  "id": "m006",
+  "no": 6,
+  "stage": "A조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": true,
+  "team1": {
+   "raw": "South Africa",
+   "ko": "남아공",
+   "flag": "🇿🇦",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "South Korea",
+   "ko": "대한민국",
+   "flag": "🇰🇷",
+   "tbd": false
+  },
+  "ground": "몬테레이",
+  "groundRaw": "Monterrey (Guadalupe)",
+  "kickoff": "2026-06-25T01:00:00.000Z"
+ },
+ {
+  "id": "m007",
+  "no": 7,
+  "stage": "B조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Canada",
+   "ko": "캐나다",
+   "flag": "🇨🇦",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Bosnia & Herzegovina",
+   "ko": "보스니아",
+   "flag": "🇧🇦",
+   "tbd": false
+  },
+  "ground": "토론토",
+  "groundRaw": "Toronto",
+  "kickoff": "2026-06-12T19:00:00.000Z"
+ },
+ {
+  "id": "m008",
+  "no": 8,
+  "stage": "B조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Qatar",
+   "ko": "카타르",
+   "flag": "🇶🇦",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Switzerland",
+   "ko": "스위스",
+   "flag": "🇨🇭",
+   "tbd": false
+  },
+  "ground": "샌프란시스코",
+  "groundRaw": "San Francisco Bay Area (Santa Clara)",
+  "kickoff": "2026-06-13T19:00:00.000Z"
+ },
+ {
+  "id": "m009",
+  "no": 9,
+  "stage": "B조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Switzerland",
+   "ko": "스위스",
+   "flag": "🇨🇭",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Bosnia & Herzegovina",
+   "ko": "보스니아",
+   "flag": "🇧🇦",
+   "tbd": false
+  },
+  "ground": "로스앤젤레스",
+  "groundRaw": "Los Angeles (Inglewood)",
+  "kickoff": "2026-06-18T19:00:00.000Z"
+ },
+ {
+  "id": "m010",
+  "no": 10,
+  "stage": "B조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Canada",
+   "ko": "캐나다",
+   "flag": "🇨🇦",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Qatar",
+   "ko": "카타르",
+   "flag": "🇶🇦",
+   "tbd": false
+  },
+  "ground": "밴쿠버",
+  "groundRaw": "Vancouver",
+  "kickoff": "2026-06-18T22:00:00.000Z"
+ },
+ {
+  "id": "m011",
+  "no": 11,
+  "stage": "B조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Switzerland",
+   "ko": "스위스",
+   "flag": "🇨🇭",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Canada",
+   "ko": "캐나다",
+   "flag": "🇨🇦",
+   "tbd": false
+  },
+  "ground": "밴쿠버",
+  "groundRaw": "Vancouver",
+  "kickoff": "2026-06-24T19:00:00.000Z"
+ },
+ {
+  "id": "m012",
+  "no": 12,
+  "stage": "B조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Bosnia & Herzegovina",
+   "ko": "보스니아",
+   "flag": "🇧🇦",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Qatar",
+   "ko": "카타르",
+   "flag": "🇶🇦",
+   "tbd": false
+  },
+  "ground": "시애틀",
+  "groundRaw": "Seattle",
+  "kickoff": "2026-06-24T19:00:00.000Z"
+ },
+ {
+  "id": "m013",
+  "no": 13,
+  "stage": "C조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Brazil",
+   "ko": "브라질",
+   "flag": "🇧🇷",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Morocco",
+   "ko": "모로코",
+   "flag": "🇲🇦",
+   "tbd": false
+  },
+  "ground": "뉴욕/뉴저지",
+  "groundRaw": "New York/New Jersey (East Rutherford)",
+  "kickoff": "2026-06-13T22:00:00.000Z"
+ },
+ {
+  "id": "m014",
+  "no": 14,
+  "stage": "C조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Haiti",
+   "ko": "아이티",
+   "flag": "🇭🇹",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Scotland",
+   "ko": "스코틀랜드",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "tbd": false
+  },
+  "ground": "보스턴",
+  "groundRaw": "Boston (Foxborough)",
+  "kickoff": "2026-06-14T01:00:00.000Z"
+ },
+ {
+  "id": "m015",
+  "no": 15,
+  "stage": "C조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Scotland",
+   "ko": "스코틀랜드",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Morocco",
+   "ko": "모로코",
+   "flag": "🇲🇦",
+   "tbd": false
+  },
+  "ground": "보스턴",
+  "groundRaw": "Boston (Foxborough)",
+  "kickoff": "2026-06-19T22:00:00.000Z"
+ },
+ {
+  "id": "m016",
+  "no": 16,
+  "stage": "C조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Brazil",
+   "ko": "브라질",
+   "flag": "🇧🇷",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Haiti",
+   "ko": "아이티",
+   "flag": "🇭🇹",
+   "tbd": false
+  },
+  "ground": "필라델피아",
+  "groundRaw": "Philadelphia",
+  "kickoff": "2026-06-20T00:30:00.000Z"
+ },
+ {
+  "id": "m017",
+  "no": 17,
+  "stage": "C조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Scotland",
+   "ko": "스코틀랜드",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Brazil",
+   "ko": "브라질",
+   "flag": "🇧🇷",
+   "tbd": false
+  },
+  "ground": "마이애미",
+  "groundRaw": "Miami (Miami Gardens)",
+  "kickoff": "2026-06-24T22:00:00.000Z"
+ },
+ {
+  "id": "m018",
+  "no": 18,
+  "stage": "C조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Morocco",
+   "ko": "모로코",
+   "flag": "🇲🇦",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Haiti",
+   "ko": "아이티",
+   "flag": "🇭🇹",
+   "tbd": false
+  },
+  "ground": "애틀랜타",
+  "groundRaw": "Atlanta",
+  "kickoff": "2026-06-24T22:00:00.000Z"
+ },
+ {
+  "id": "m019",
+  "no": 19,
+  "stage": "D조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "USA",
+   "ko": "미국",
+   "flag": "🇺🇸",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Paraguay",
+   "ko": "파라과이",
+   "flag": "🇵🇾",
+   "tbd": false
+  },
+  "ground": "로스앤젤레스",
+  "groundRaw": "Los Angeles (Inglewood)",
+  "kickoff": "2026-06-13T01:00:00.000Z"
+ },
+ {
+  "id": "m020",
+  "no": 20,
+  "stage": "D조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Australia",
+   "ko": "호주",
+   "flag": "🇦🇺",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Turkey",
+   "ko": "튀르키예",
+   "flag": "🇹🇷",
+   "tbd": false
+  },
+  "ground": "밴쿠버",
+  "groundRaw": "Vancouver",
+  "kickoff": "2026-06-14T04:00:00.000Z"
+ },
+ {
+  "id": "m021",
+  "no": 21,
+  "stage": "D조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "USA",
+   "ko": "미국",
+   "flag": "🇺🇸",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Australia",
+   "ko": "호주",
+   "flag": "🇦🇺",
+   "tbd": false
+  },
+  "ground": "시애틀",
+  "groundRaw": "Seattle",
+  "kickoff": "2026-06-19T19:00:00.000Z"
+ },
+ {
+  "id": "m022",
+  "no": 22,
+  "stage": "D조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Turkey",
+   "ko": "튀르키예",
+   "flag": "🇹🇷",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Paraguay",
+   "ko": "파라과이",
+   "flag": "🇵🇾",
+   "tbd": false
+  },
+  "ground": "샌프란시스코",
+  "groundRaw": "San Francisco Bay Area (Santa Clara)",
+  "kickoff": "2026-06-20T03:00:00.000Z"
+ },
+ {
+  "id": "m023",
+  "no": 23,
+  "stage": "D조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Turkey",
+   "ko": "튀르키예",
+   "flag": "🇹🇷",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "USA",
+   "ko": "미국",
+   "flag": "🇺🇸",
+   "tbd": false
+  },
+  "ground": "로스앤젤레스",
+  "groundRaw": "Los Angeles (Inglewood)",
+  "kickoff": "2026-06-26T02:00:00.000Z"
+ },
+ {
+  "id": "m024",
+  "no": 24,
+  "stage": "D조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Paraguay",
+   "ko": "파라과이",
+   "flag": "🇵🇾",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Australia",
+   "ko": "호주",
+   "flag": "🇦🇺",
+   "tbd": false
+  },
+  "ground": "샌프란시스코",
+  "groundRaw": "San Francisco Bay Area (Santa Clara)",
+  "kickoff": "2026-06-26T02:00:00.000Z"
+ },
+ {
+  "id": "m025",
+  "no": 25,
+  "stage": "E조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Germany",
+   "ko": "독일",
+   "flag": "🇩🇪",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Curaçao",
+   "ko": "쿠라소",
+   "flag": "🇨🇼",
+   "tbd": false
+  },
+  "ground": "휴스턴",
+  "groundRaw": "Houston",
+  "kickoff": "2026-06-14T17:00:00.000Z"
+ },
+ {
+  "id": "m026",
+  "no": 26,
+  "stage": "E조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Ivory Coast",
+   "ko": "코트디부아르",
+   "flag": "🇨🇮",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Ecuador",
+   "ko": "에콰도르",
+   "flag": "🇪🇨",
+   "tbd": false
+  },
+  "ground": "필라델피아",
+  "groundRaw": "Philadelphia",
+  "kickoff": "2026-06-14T23:00:00.000Z"
+ },
+ {
+  "id": "m027",
+  "no": 27,
+  "stage": "E조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Germany",
+   "ko": "독일",
+   "flag": "🇩🇪",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Ivory Coast",
+   "ko": "코트디부아르",
+   "flag": "🇨🇮",
+   "tbd": false
+  },
+  "ground": "토론토",
+  "groundRaw": "Toronto",
+  "kickoff": "2026-06-20T20:00:00.000Z"
+ },
+ {
+  "id": "m028",
+  "no": 28,
+  "stage": "E조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Ecuador",
+   "ko": "에콰도르",
+   "flag": "🇪🇨",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Curaçao",
+   "ko": "쿠라소",
+   "flag": "🇨🇼",
+   "tbd": false
+  },
+  "ground": "캔자스시티",
+  "groundRaw": "Kansas City",
+  "kickoff": "2026-06-21T00:00:00.000Z"
+ },
+ {
+  "id": "m029",
+  "no": 29,
+  "stage": "E조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Curaçao",
+   "ko": "쿠라소",
+   "flag": "🇨🇼",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Ivory Coast",
+   "ko": "코트디부아르",
+   "flag": "🇨🇮",
+   "tbd": false
+  },
+  "ground": "필라델피아",
+  "groundRaw": "Philadelphia",
+  "kickoff": "2026-06-25T20:00:00.000Z"
+ },
+ {
+  "id": "m030",
+  "no": 30,
+  "stage": "E조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Ecuador",
+   "ko": "에콰도르",
+   "flag": "🇪🇨",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Germany",
+   "ko": "독일",
+   "flag": "🇩🇪",
+   "tbd": false
+  },
+  "ground": "뉴욕/뉴저지",
+  "groundRaw": "New York/New Jersey (East Rutherford)",
+  "kickoff": "2026-06-25T20:00:00.000Z"
+ },
+ {
+  "id": "m031",
+  "no": 31,
+  "stage": "F조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Netherlands",
+   "ko": "네덜란드",
+   "flag": "🇳🇱",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Japan",
+   "ko": "일본",
+   "flag": "🇯🇵",
+   "tbd": false
+  },
+  "ground": "댈러스",
+  "groundRaw": "Dallas (Arlington)",
+  "kickoff": "2026-06-14T20:00:00.000Z"
+ },
+ {
+  "id": "m032",
+  "no": 32,
+  "stage": "F조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Sweden",
+   "ko": "스웨덴",
+   "flag": "🇸🇪",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Tunisia",
+   "ko": "튀니지",
+   "flag": "🇹🇳",
+   "tbd": false
+  },
+  "ground": "몬테레이",
+  "groundRaw": "Monterrey (Guadalupe)",
+  "kickoff": "2026-06-15T02:00:00.000Z"
+ },
+ {
+  "id": "m033",
+  "no": 33,
+  "stage": "F조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Netherlands",
+   "ko": "네덜란드",
+   "flag": "🇳🇱",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Sweden",
+   "ko": "스웨덴",
+   "flag": "🇸🇪",
+   "tbd": false
+  },
+  "ground": "휴스턴",
+  "groundRaw": "Houston",
+  "kickoff": "2026-06-20T17:00:00.000Z"
+ },
+ {
+  "id": "m034",
+  "no": 34,
+  "stage": "F조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Tunisia",
+   "ko": "튀니지",
+   "flag": "🇹🇳",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Japan",
+   "ko": "일본",
+   "flag": "🇯🇵",
+   "tbd": false
+  },
+  "ground": "몬테레이",
+  "groundRaw": "Monterrey (Guadalupe)",
+  "kickoff": "2026-06-21T04:00:00.000Z"
+ },
+ {
+  "id": "m035",
+  "no": 35,
+  "stage": "F조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Japan",
+   "ko": "일본",
+   "flag": "🇯🇵",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Sweden",
+   "ko": "스웨덴",
+   "flag": "🇸🇪",
+   "tbd": false
+  },
+  "ground": "댈러스",
+  "groundRaw": "Dallas (Arlington)",
+  "kickoff": "2026-06-25T23:00:00.000Z"
+ },
+ {
+  "id": "m036",
+  "no": 36,
+  "stage": "F조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Tunisia",
+   "ko": "튀니지",
+   "flag": "🇹🇳",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Netherlands",
+   "ko": "네덜란드",
+   "flag": "🇳🇱",
+   "tbd": false
+  },
+  "ground": "캔자스시티",
+  "groundRaw": "Kansas City",
+  "kickoff": "2026-06-25T23:00:00.000Z"
+ },
+ {
+  "id": "m037",
+  "no": 37,
+  "stage": "G조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Belgium",
+   "ko": "벨기에",
+   "flag": "🇧🇪",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Egypt",
+   "ko": "이집트",
+   "flag": "🇪🇬",
+   "tbd": false
+  },
+  "ground": "시애틀",
+  "groundRaw": "Seattle",
+  "kickoff": "2026-06-15T19:00:00.000Z"
+ },
+ {
+  "id": "m038",
+  "no": 38,
+  "stage": "G조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Iran",
+   "ko": "이란",
+   "flag": "🇮🇷",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "New Zealand",
+   "ko": "뉴질랜드",
+   "flag": "🇳🇿",
+   "tbd": false
+  },
+  "ground": "로스앤젤레스",
+  "groundRaw": "Los Angeles (Inglewood)",
+  "kickoff": "2026-06-16T01:00:00.000Z"
+ },
+ {
+  "id": "m039",
+  "no": 39,
+  "stage": "G조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Belgium",
+   "ko": "벨기에",
+   "flag": "🇧🇪",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Iran",
+   "ko": "이란",
+   "flag": "🇮🇷",
+   "tbd": false
+  },
+  "ground": "로스앤젤레스",
+  "groundRaw": "Los Angeles (Inglewood)",
+  "kickoff": "2026-06-21T19:00:00.000Z"
+ },
+ {
+  "id": "m040",
+  "no": 40,
+  "stage": "G조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "New Zealand",
+   "ko": "뉴질랜드",
+   "flag": "🇳🇿",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Egypt",
+   "ko": "이집트",
+   "flag": "🇪🇬",
+   "tbd": false
+  },
+  "ground": "밴쿠버",
+  "groundRaw": "Vancouver",
+  "kickoff": "2026-06-22T01:00:00.000Z"
+ },
+ {
+  "id": "m041",
+  "no": 41,
+  "stage": "G조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Egypt",
+   "ko": "이집트",
+   "flag": "🇪🇬",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Iran",
+   "ko": "이란",
+   "flag": "🇮🇷",
+   "tbd": false
+  },
+  "ground": "시애틀",
+  "groundRaw": "Seattle",
+  "kickoff": "2026-06-27T03:00:00.000Z"
+ },
+ {
+  "id": "m042",
+  "no": 42,
+  "stage": "G조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "New Zealand",
+   "ko": "뉴질랜드",
+   "flag": "🇳🇿",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Belgium",
+   "ko": "벨기에",
+   "flag": "🇧🇪",
+   "tbd": false
+  },
+  "ground": "밴쿠버",
+  "groundRaw": "Vancouver",
+  "kickoff": "2026-06-27T03:00:00.000Z"
+ },
+ {
+  "id": "m043",
+  "no": 43,
+  "stage": "H조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Spain",
+   "ko": "스페인",
+   "flag": "🇪🇸",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Cape Verde",
+   "ko": "카보베르데",
+   "flag": "🇨🇻",
+   "tbd": false
+  },
+  "ground": "애틀랜타",
+  "groundRaw": "Atlanta",
+  "kickoff": "2026-06-15T16:00:00.000Z"
+ },
+ {
+  "id": "m044",
+  "no": 44,
+  "stage": "H조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Saudi Arabia",
+   "ko": "사우디",
+   "flag": "🇸🇦",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Uruguay",
+   "ko": "우루과이",
+   "flag": "🇺🇾",
+   "tbd": false
+  },
+  "ground": "마이애미",
+  "groundRaw": "Miami (Miami Gardens)",
+  "kickoff": "2026-06-15T22:00:00.000Z"
+ },
+ {
+  "id": "m045",
+  "no": 45,
+  "stage": "H조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Spain",
+   "ko": "스페인",
+   "flag": "🇪🇸",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Saudi Arabia",
+   "ko": "사우디",
+   "flag": "🇸🇦",
+   "tbd": false
+  },
+  "ground": "애틀랜타",
+  "groundRaw": "Atlanta",
+  "kickoff": "2026-06-21T16:00:00.000Z"
+ },
+ {
+  "id": "m046",
+  "no": 46,
+  "stage": "H조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Uruguay",
+   "ko": "우루과이",
+   "flag": "🇺🇾",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Cape Verde",
+   "ko": "카보베르데",
+   "flag": "🇨🇻",
+   "tbd": false
+  },
+  "ground": "마이애미",
+  "groundRaw": "Miami (Miami Gardens)",
+  "kickoff": "2026-06-21T22:00:00.000Z"
+ },
+ {
+  "id": "m047",
+  "no": 47,
+  "stage": "H조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Cape Verde",
+   "ko": "카보베르데",
+   "flag": "🇨🇻",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Saudi Arabia",
+   "ko": "사우디",
+   "flag": "🇸🇦",
+   "tbd": false
+  },
+  "ground": "휴스턴",
+  "groundRaw": "Houston",
+  "kickoff": "2026-06-27T00:00:00.000Z"
+ },
+ {
+  "id": "m048",
+  "no": 48,
+  "stage": "H조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Uruguay",
+   "ko": "우루과이",
+   "flag": "🇺🇾",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Spain",
+   "ko": "스페인",
+   "flag": "🇪🇸",
+   "tbd": false
+  },
+  "ground": "과달라하라",
+  "groundRaw": "Guadalajara (Zapopan)",
+  "kickoff": "2026-06-27T00:00:00.000Z"
+ },
+ {
+  "id": "m049",
+  "no": 49,
+  "stage": "I조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "France",
+   "ko": "프랑스",
+   "flag": "🇫🇷",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Senegal",
+   "ko": "세네갈",
+   "flag": "🇸🇳",
+   "tbd": false
+  },
+  "ground": "뉴욕/뉴저지",
+  "groundRaw": "New York/New Jersey (East Rutherford)",
+  "kickoff": "2026-06-16T19:00:00.000Z"
+ },
+ {
+  "id": "m050",
+  "no": 50,
+  "stage": "I조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Iraq",
+   "ko": "이라크",
+   "flag": "🇮🇶",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Norway",
+   "ko": "노르웨이",
+   "flag": "🇳🇴",
+   "tbd": false
+  },
+  "ground": "보스턴",
+  "groundRaw": "Boston (Foxborough)",
+  "kickoff": "2026-06-16T22:00:00.000Z"
+ },
+ {
+  "id": "m051",
+  "no": 51,
+  "stage": "I조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "France",
+   "ko": "프랑스",
+   "flag": "🇫🇷",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Iraq",
+   "ko": "이라크",
+   "flag": "🇮🇶",
+   "tbd": false
+  },
+  "ground": "필라델피아",
+  "groundRaw": "Philadelphia",
+  "kickoff": "2026-06-22T21:00:00.000Z"
+ },
+ {
+  "id": "m052",
+  "no": 52,
+  "stage": "I조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Norway",
+   "ko": "노르웨이",
+   "flag": "🇳🇴",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Senegal",
+   "ko": "세네갈",
+   "flag": "🇸🇳",
+   "tbd": false
+  },
+  "ground": "뉴욕/뉴저지",
+  "groundRaw": "New York/New Jersey (East Rutherford)",
+  "kickoff": "2026-06-23T00:00:00.000Z"
+ },
+ {
+  "id": "m053",
+  "no": 53,
+  "stage": "I조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Norway",
+   "ko": "노르웨이",
+   "flag": "🇳🇴",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "France",
+   "ko": "프랑스",
+   "flag": "🇫🇷",
+   "tbd": false
+  },
+  "ground": "보스턴",
+  "groundRaw": "Boston (Foxborough)",
+  "kickoff": "2026-06-26T19:00:00.000Z"
+ },
+ {
+  "id": "m054",
+  "no": 54,
+  "stage": "I조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Senegal",
+   "ko": "세네갈",
+   "flag": "🇸🇳",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Iraq",
+   "ko": "이라크",
+   "flag": "🇮🇶",
+   "tbd": false
+  },
+  "ground": "토론토",
+  "groundRaw": "Toronto",
+  "kickoff": "2026-06-26T19:00:00.000Z"
+ },
+ {
+  "id": "m055",
+  "no": 55,
+  "stage": "J조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Argentina",
+   "ko": "아르헨티나",
+   "flag": "🇦🇷",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Algeria",
+   "ko": "알제리",
+   "flag": "🇩🇿",
+   "tbd": false
+  },
+  "ground": "캔자스시티",
+  "groundRaw": "Kansas City",
+  "kickoff": "2026-06-17T01:00:00.000Z"
+ },
+ {
+  "id": "m056",
+  "no": 56,
+  "stage": "J조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Austria",
+   "ko": "오스트리아",
+   "flag": "🇦🇹",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Jordan",
+   "ko": "요르단",
+   "flag": "🇯🇴",
+   "tbd": false
+  },
+  "ground": "샌프란시스코",
+  "groundRaw": "San Francisco Bay Area (Santa Clara)",
+  "kickoff": "2026-06-17T04:00:00.000Z"
+ },
+ {
+  "id": "m057",
+  "no": 57,
+  "stage": "J조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Argentina",
+   "ko": "아르헨티나",
+   "flag": "🇦🇷",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Austria",
+   "ko": "오스트리아",
+   "flag": "🇦🇹",
+   "tbd": false
+  },
+  "ground": "댈러스",
+  "groundRaw": "Dallas (Arlington)",
+  "kickoff": "2026-06-22T17:00:00.000Z"
+ },
+ {
+  "id": "m058",
+  "no": 58,
+  "stage": "J조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Jordan",
+   "ko": "요르단",
+   "flag": "🇯🇴",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Algeria",
+   "ko": "알제리",
+   "flag": "🇩🇿",
+   "tbd": false
+  },
+  "ground": "샌프란시스코",
+  "groundRaw": "San Francisco Bay Area (Santa Clara)",
+  "kickoff": "2026-06-23T03:00:00.000Z"
+ },
+ {
+  "id": "m059",
+  "no": 59,
+  "stage": "J조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Algeria",
+   "ko": "알제리",
+   "flag": "🇩🇿",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Austria",
+   "ko": "오스트리아",
+   "flag": "🇦🇹",
+   "tbd": false
+  },
+  "ground": "캔자스시티",
+  "groundRaw": "Kansas City",
+  "kickoff": "2026-06-28T02:00:00.000Z"
+ },
+ {
+  "id": "m060",
+  "no": 60,
+  "stage": "J조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Jordan",
+   "ko": "요르단",
+   "flag": "🇯🇴",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Argentina",
+   "ko": "아르헨티나",
+   "flag": "🇦🇷",
+   "tbd": false
+  },
+  "ground": "댈러스",
+  "groundRaw": "Dallas (Arlington)",
+  "kickoff": "2026-06-28T02:00:00.000Z"
+ },
+ {
+  "id": "m061",
+  "no": 61,
+  "stage": "K조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Portugal",
+   "ko": "포르투갈",
+   "flag": "🇵🇹",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "DR Congo",
+   "ko": "콩고DR",
+   "flag": "🇨🇩",
+   "tbd": false
+  },
+  "ground": "휴스턴",
+  "groundRaw": "Houston",
+  "kickoff": "2026-06-17T17:00:00.000Z"
+ },
+ {
+  "id": "m062",
+  "no": 62,
+  "stage": "K조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Uzbekistan",
+   "ko": "우즈베키스탄",
+   "flag": "🇺🇿",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Colombia",
+   "ko": "콜롬비아",
+   "flag": "🇨🇴",
+   "tbd": false
+  },
+  "ground": "멕시코시티",
+  "groundRaw": "Mexico City",
+  "kickoff": "2026-06-18T02:00:00.000Z"
+ },
+ {
+  "id": "m063",
+  "no": 63,
+  "stage": "K조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Portugal",
+   "ko": "포르투갈",
+   "flag": "🇵🇹",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Uzbekistan",
+   "ko": "우즈베키스탄",
+   "flag": "🇺🇿",
+   "tbd": false
+  },
+  "ground": "휴스턴",
+  "groundRaw": "Houston",
+  "kickoff": "2026-06-23T17:00:00.000Z"
+ },
+ {
+  "id": "m064",
+  "no": 64,
+  "stage": "K조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Colombia",
+   "ko": "콜롬비아",
+   "flag": "🇨🇴",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "DR Congo",
+   "ko": "콩고DR",
+   "flag": "🇨🇩",
+   "tbd": false
+  },
+  "ground": "과달라하라",
+  "groundRaw": "Guadalajara (Zapopan)",
+  "kickoff": "2026-06-24T02:00:00.000Z"
+ },
+ {
+  "id": "m065",
+  "no": 65,
+  "stage": "K조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Colombia",
+   "ko": "콜롬비아",
+   "flag": "🇨🇴",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Portugal",
+   "ko": "포르투갈",
+   "flag": "🇵🇹",
+   "tbd": false
+  },
+  "ground": "마이애미",
+  "groundRaw": "Miami (Miami Gardens)",
+  "kickoff": "2026-06-27T23:30:00.000Z"
+ },
+ {
+  "id": "m066",
+  "no": 66,
+  "stage": "K조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "DR Congo",
+   "ko": "콩고DR",
+   "flag": "🇨🇩",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Uzbekistan",
+   "ko": "우즈베키스탄",
+   "flag": "🇺🇿",
+   "tbd": false
+  },
+  "ground": "애틀랜타",
+  "groundRaw": "Atlanta",
+  "kickoff": "2026-06-27T23:30:00.000Z"
+ },
+ {
+  "id": "m067",
+  "no": 67,
+  "stage": "L조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "England",
+   "ko": "잉글랜드",
+   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Croatia",
+   "ko": "크로아티아",
+   "flag": "🇭🇷",
+   "tbd": false
+  },
+  "ground": "댈러스",
+  "groundRaw": "Dallas (Arlington)",
+  "kickoff": "2026-06-17T20:00:00.000Z"
+ },
+ {
+  "id": "m068",
+  "no": 68,
+  "stage": "L조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Ghana",
+   "ko": "가나",
+   "flag": "🇬🇭",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Panama",
+   "ko": "파나마",
+   "flag": "🇵🇦",
+   "tbd": false
+  },
+  "ground": "토론토",
+  "groundRaw": "Toronto",
+  "kickoff": "2026-06-17T23:00:00.000Z"
+ },
+ {
+  "id": "m069",
+  "no": 69,
+  "stage": "L조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "England",
+   "ko": "잉글랜드",
+   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Ghana",
+   "ko": "가나",
+   "flag": "🇬🇭",
+   "tbd": false
+  },
+  "ground": "보스턴",
+  "groundRaw": "Boston (Foxborough)",
+  "kickoff": "2026-06-23T20:00:00.000Z"
+ },
+ {
+  "id": "m070",
+  "no": 70,
+  "stage": "L조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Panama",
+   "ko": "파나마",
+   "flag": "🇵🇦",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Croatia",
+   "ko": "크로아티아",
+   "flag": "🇭🇷",
+   "tbd": false
+  },
+  "ground": "토론토",
+  "groundRaw": "Toronto",
+  "kickoff": "2026-06-23T23:00:00.000Z"
+ },
+ {
+  "id": "m071",
+  "no": 71,
+  "stage": "L조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Panama",
+   "ko": "파나마",
+   "flag": "🇵🇦",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "England",
+   "ko": "잉글랜드",
+   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "tbd": false
+  },
+  "ground": "뉴욕/뉴저지",
+  "groundRaw": "New York/New Jersey (East Rutherford)",
+  "kickoff": "2026-06-27T21:00:00.000Z"
+ },
+ {
+  "id": "m072",
+  "no": 72,
+  "stage": "L조",
+  "isGroup": true,
+  "knockout": false,
+  "korea": false,
+  "team1": {
+   "raw": "Croatia",
+   "ko": "크로아티아",
+   "flag": "🇭🇷",
+   "tbd": false
+  },
+  "team2": {
+   "raw": "Ghana",
+   "ko": "가나",
+   "flag": "🇬🇭",
+   "tbd": false
+  },
+  "ground": "필라델피아",
+  "groundRaw": "Philadelphia",
+  "kickoff": "2026-06-27T21:00:00.000Z"
+ },
+ {
+  "id": "m073",
+  "no": 73,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "2A",
+   "ko": "A조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "2B",
+   "ko": "B조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "로스앤젤레스",
+  "groundRaw": "Los Angeles (Inglewood)",
+  "kickoff": "2026-06-28T19:00:00.000Z"
+ },
+ {
+  "id": "m074",
+  "no": 74,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1E",
+   "ko": "E조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "3A/B/C/D/F",
+   "ko": "3위(A·B·C·D·F조)",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "보스턴",
+  "groundRaw": "Boston (Foxborough)",
+  "kickoff": "2026-06-29T20:30:00.000Z"
+ },
+ {
+  "id": "m075",
+  "no": 75,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1F",
+   "ko": "F조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "2C",
+   "ko": "C조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "몬테레이",
+  "groundRaw": "Monterrey (Guadalupe)",
+  "kickoff": "2026-06-30T01:00:00.000Z"
+ },
+ {
+  "id": "m076",
+  "no": 76,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1C",
+   "ko": "C조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "2F",
+   "ko": "F조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "휴스턴",
+  "groundRaw": "Houston",
+  "kickoff": "2026-06-29T17:00:00.000Z"
+ },
+ {
+  "id": "m077",
+  "no": 77,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1I",
+   "ko": "I조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "3C/D/F/G/H",
+   "ko": "3위(C·D·F·G·H조)",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "뉴욕/뉴저지",
+  "groundRaw": "New York/New Jersey (East Rutherford)",
+  "kickoff": "2026-06-30T21:00:00.000Z"
+ },
+ {
+  "id": "m078",
+  "no": 78,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "2E",
+   "ko": "E조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "2I",
+   "ko": "I조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "댈러스",
+  "groundRaw": "Dallas (Arlington)",
+  "kickoff": "2026-06-30T17:00:00.000Z"
+ },
+ {
+  "id": "m079",
+  "no": 79,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1A",
+   "ko": "A조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "3C/E/F/H/I",
+   "ko": "3위(C·E·F·H·I조)",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "멕시코시티",
+  "groundRaw": "Mexico City",
+  "kickoff": "2026-07-01T01:00:00.000Z"
+ },
+ {
+  "id": "m080",
+  "no": 80,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1L",
+   "ko": "L조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "3E/H/I/J/K",
+   "ko": "3위(E·H·I·J·K조)",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "애틀랜타",
+  "groundRaw": "Atlanta",
+  "kickoff": "2026-07-01T16:00:00.000Z"
+ },
+ {
+  "id": "m081",
+  "no": 81,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1D",
+   "ko": "D조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "3B/E/F/I/J",
+   "ko": "3위(B·E·F·I·J조)",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "샌프란시스코",
+  "groundRaw": "San Francisco Bay Area (Santa Clara)",
+  "kickoff": "2026-07-02T00:00:00.000Z"
+ },
+ {
+  "id": "m082",
+  "no": 82,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1G",
+   "ko": "G조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "3A/E/H/I/J",
+   "ko": "3위(A·E·H·I·J조)",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "시애틀",
+  "groundRaw": "Seattle",
+  "kickoff": "2026-07-01T20:00:00.000Z"
+ },
+ {
+  "id": "m083",
+  "no": 83,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "2K",
+   "ko": "K조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "2L",
+   "ko": "L조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "토론토",
+  "groundRaw": "Toronto",
+  "kickoff": "2026-07-02T23:00:00.000Z"
+ },
+ {
+  "id": "m084",
+  "no": 84,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1H",
+   "ko": "H조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "2J",
+   "ko": "J조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "로스앤젤레스",
+  "groundRaw": "Los Angeles (Inglewood)",
+  "kickoff": "2026-07-02T19:00:00.000Z"
+ },
+ {
+  "id": "m085",
+  "no": 85,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1B",
+   "ko": "B조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "3E/F/G/I/J",
+   "ko": "3위(E·F·G·I·J조)",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "밴쿠버",
+  "groundRaw": "Vancouver",
+  "kickoff": "2026-07-03T03:00:00.000Z"
+ },
+ {
+  "id": "m086",
+  "no": 86,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1J",
+   "ko": "J조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "2H",
+   "ko": "H조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "마이애미",
+  "groundRaw": "Miami (Miami Gardens)",
+  "kickoff": "2026-07-03T22:00:00.000Z"
+ },
+ {
+  "id": "m087",
+  "no": 87,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "1K",
+   "ko": "K조 1위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "3D/E/I/J/L",
+   "ko": "3위(D·E·I·J·L조)",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "캔자스시티",
+  "groundRaw": "Kansas City",
+  "kickoff": "2026-07-04T01:30:00.000Z"
+ },
+ {
+  "id": "m088",
+  "no": 88,
+  "stage": "32강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "2D",
+   "ko": "D조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "2G",
+   "ko": "G조 2위",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "댈러스",
+  "groundRaw": "Dallas (Arlington)",
+  "kickoff": "2026-07-03T18:00:00.000Z"
+ },
+ {
+  "id": "m089",
+  "no": 89,
+  "stage": "16강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W74",
+   "ko": "74경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W77",
+   "ko": "77경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "필라델피아",
+  "groundRaw": "Philadelphia",
+  "kickoff": "2026-07-04T21:00:00.000Z"
+ },
+ {
+  "id": "m090",
+  "no": 90,
+  "stage": "16강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W73",
+   "ko": "73경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W75",
+   "ko": "75경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "휴스턴",
+  "groundRaw": "Houston",
+  "kickoff": "2026-07-04T17:00:00.000Z"
+ },
+ {
+  "id": "m091",
+  "no": 91,
+  "stage": "16강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W76",
+   "ko": "76경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W78",
+   "ko": "78경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "뉴욕/뉴저지",
+  "groundRaw": "New York/New Jersey (East Rutherford)",
+  "kickoff": "2026-07-05T20:00:00.000Z"
+ },
+ {
+  "id": "m092",
+  "no": 92,
+  "stage": "16강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W79",
+   "ko": "79경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W80",
+   "ko": "80경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "멕시코시티",
+  "groundRaw": "Mexico City",
+  "kickoff": "2026-07-06T00:00:00.000Z"
+ },
+ {
+  "id": "m093",
+  "no": 93,
+  "stage": "16강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W83",
+   "ko": "83경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W84",
+   "ko": "84경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "댈러스",
+  "groundRaw": "Dallas (Arlington)",
+  "kickoff": "2026-07-06T19:00:00.000Z"
+ },
+ {
+  "id": "m094",
+  "no": 94,
+  "stage": "16강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W81",
+   "ko": "81경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W82",
+   "ko": "82경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "시애틀",
+  "groundRaw": "Seattle",
+  "kickoff": "2026-07-07T00:00:00.000Z"
+ },
+ {
+  "id": "m095",
+  "no": 95,
+  "stage": "16강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W86",
+   "ko": "86경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W88",
+   "ko": "88경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "애틀랜타",
+  "groundRaw": "Atlanta",
+  "kickoff": "2026-07-07T16:00:00.000Z"
+ },
+ {
+  "id": "m096",
+  "no": 96,
+  "stage": "16강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W85",
+   "ko": "85경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W87",
+   "ko": "87경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "밴쿠버",
+  "groundRaw": "Vancouver",
+  "kickoff": "2026-07-07T20:00:00.000Z"
+ },
+ {
+  "id": "m097",
+  "no": 97,
+  "stage": "8강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W89",
+   "ko": "89경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W90",
+   "ko": "90경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "보스턴",
+  "groundRaw": "Boston (Foxborough)",
+  "kickoff": "2026-07-09T20:00:00.000Z"
+ },
+ {
+  "id": "m098",
+  "no": 98,
+  "stage": "8강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W93",
+   "ko": "93경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W94",
+   "ko": "94경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "로스앤젤레스",
+  "groundRaw": "Los Angeles (Inglewood)",
+  "kickoff": "2026-07-10T19:00:00.000Z"
+ },
+ {
+  "id": "m099",
+  "no": 99,
+  "stage": "8강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W91",
+   "ko": "91경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W92",
+   "ko": "92경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "마이애미",
+  "groundRaw": "Miami (Miami Gardens)",
+  "kickoff": "2026-07-11T21:00:00.000Z"
+ },
+ {
+  "id": "m100",
+  "no": 100,
+  "stage": "8강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W95",
+   "ko": "95경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W96",
+   "ko": "96경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "캔자스시티",
+  "groundRaw": "Kansas City",
+  "kickoff": "2026-07-12T01:00:00.000Z"
+ },
+ {
+  "id": "m101",
+  "no": 101,
+  "stage": "4강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W97",
+   "ko": "97경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W98",
+   "ko": "98경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "댈러스",
+  "groundRaw": "Dallas (Arlington)",
+  "kickoff": "2026-07-14T19:00:00.000Z"
+ },
+ {
+  "id": "m102",
+  "no": 102,
+  "stage": "4강",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W99",
+   "ko": "99경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W100",
+   "ko": "100경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "애틀랜타",
+  "groundRaw": "Atlanta",
+  "kickoff": "2026-07-15T19:00:00.000Z"
+ },
+ {
+  "id": "m103",
+  "no": 103,
+  "stage": "3·4위전",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "L101",
+   "ko": "101경기 패자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "L102",
+   "ko": "102경기 패자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "마이애미",
+  "groundRaw": "Miami (Miami Gardens)",
+  "kickoff": "2026-07-18T21:00:00.000Z"
+ },
+ {
+  "id": "m104",
+  "no": 104,
+  "stage": "결승",
+  "isGroup": false,
+  "knockout": true,
+  "korea": false,
+  "team1": {
+   "raw": "W101",
+   "ko": "101경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "team2": {
+   "raw": "W102",
+   "ko": "102경기 승자",
+   "flag": "🏳️",
+   "tbd": true
+  },
+  "ground": "뉴욕/뉴저지",
+  "groundRaw": "New York/New Jersey (East Rutherford)",
+  "kickoff": "2026-07-19T19:00:00.000Z"
+ }
+]
