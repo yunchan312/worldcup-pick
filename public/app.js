@@ -125,13 +125,18 @@ function cardHTML(mt) {
   else status = `<div class="status closed">⚽ 경기 시작됨</div>`;
 
   const picks = outcomeLabels(mt).map(o => {
-    const taken = CLAIMS[mt.id] && CLAIMS[mt.id][o.k];
-    if (taken) {
-      const sc = taken.score ? `<small>예측 ${escapeHTML(taken.score)}</small>` : "";
-      return `<div class="pick taken"><div class="lab">${escapeHTML(o.lab)}</div><div class="who">🔒 ${escapeHTML(taken.name)}${sc}</div></div>`;
-    }
+    const list = (CLAIMS[mt.id] && CLAIMS[mt.id][o.k]) || [];
+    const tags = list.map(p => {
+      const me = p.name === NAME ? " me" : "";
+      const sc = p.score ? `<span class="sc">${escapeHTML(p.score)}</span>` : "";
+      return `<span class="nmtag${me}">${escapeHTML(p.name)}${sc}</span>`;
+    }).join("");
+    const cnt = list.length ? `<div class="cnt">${list.length}명</div>` : "";
+    const names = list.length ? `<div class="names">${tags}</div>` : "";
     return `<div class="pick ${isOpen ? "" : "disabled"}" data-mid="${mt.id}" data-k="${o.k}" data-open="${isOpen ? 1 : 0}">
-      <div class="lab">${escapeHTML(o.lab)}</div><div class="sub">${isOpen ? "눌러서 찜" : "잠김"}</div></div>`;
+      <div class="lab">${escapeHTML(o.lab)}</div>
+      <div class="sub">${isOpen ? "눌러서 선택" : "잠김"}</div>
+      ${cnt}${names}</div>`;
   }).join("");
 
   let editor = "";
@@ -165,7 +170,7 @@ function cardHTML(mt) {
   </div>`;
 }
 function footHTML() {
-  return `<div class="footnote">예측은 경기 <b>1시간 전</b>에 열리고, 한 명이 찜하면 그 항목은 잠깁니다.<br>같은 서버에 접속한 모두가 같은 찜 현황을 봅니다.</div>`;
+  return `<div class="footnote">예측은 경기 <b>1시간 전</b>에 열립니다. 같은 경기의 승/무/패에 <b>여러 명이 참여</b>할 수 있고, 선택한 사람이 모두 표시됩니다.<br>같은 서버에 접속한 모두가 같은 현황을 봅니다.</div>`;
 }
 
 /* ---------- 이벤트 ---------- */
@@ -195,8 +200,10 @@ async function doConfirm() {
   const score = ($("#scoreInput") && $("#scoreInput").value.trim()) || "";
   const res = await postClaim(mid, k, score);
   editing = null;
-  if (res.status === 200) { CLAIMS[mid] = res.data.claim; render(); }
-  else { await fetchState(); render(); alert(res.data.error || "찜에 실패했어요."); }
+  if (res.status === 200) {
+    CLAIMS[mid] = res.data.claim; render();
+    if (res.data.inserted === false) alert("이미 같은 항목에 기록돼 있어요. 선택 기록은 변경되지 않습니다.");
+  } else { await fetchState(); render(); alert(res.data.error || "선택에 실패했어요."); }
 }
 
 /* ---------- 루프 ---------- */
