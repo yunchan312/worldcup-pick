@@ -15,8 +15,6 @@ header.top h1{font-size:20px;margin:0;letter-spacing:-.3px}
 header.top h1 span{color:var(--kor-red)}
 .whoami{font-size:13px;color:var(--muted);text-align:right;white-space:nowrap}
 .whoami b{color:var(--ink)}
-.whoami button{margin-left:6px;font-size:12px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 9px;cursor:pointer;color:var(--muted)}
-.whoami button:hover{color:var(--ink)}
 
 /* filter bar */
 .filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 2px 14px;align-items:center}
@@ -30,11 +28,13 @@ header.top h1 span{color:var(--kor-red)}
 .gate .flag{font-size:40px;line-height:1}
 .gate h2{margin:14px 0 6px;font-size:19px}
 .gate p{margin:0 0 20px;color:var(--muted);font-size:14px}
+.gate p b{color:var(--ink)}
 .gate input{width:100%;font-size:17px;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;outline:none;text-align:center}
 .gate input:focus{border-color:var(--kor-blue)}
 .gate .err{color:var(--kor-red);font-size:13px;min-height:18px;margin:8px 0 2px}
 .btn-primary{width:100%;margin-top:8px;font-size:16px;font-weight:600;color:#fff;background:var(--kor-blue);border:none;border-radius:12px;padding:14px;cursor:pointer}
 .btn-primary:hover{filter:brightness(1.08)}
+.btn-primary:disabled{opacity:.6;cursor:default}
 
 /* card */
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:var(--shadow)}
@@ -62,11 +62,9 @@ header.top h1 span{color:var(--kor-red)}
   min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;transition:border-color .12s,background .12s}
 .pick .lab{font-size:13.5px;font-weight:700;line-height:1.2}
 .pick .sub{font-size:11px;color:var(--muted)}
-.pick:hover:not(.disabled):not(.taken){border-color:var(--kor-blue);background:#f3f6fb}
+.pick:hover:not(.disabled):not(.mine){border-color:var(--kor-blue);background:#f3f6fb}
 .pick.disabled{cursor:not-allowed;opacity:.55;background:#faf9f7}
-.pick.taken{cursor:default;border-color:var(--line);background:#f4f7f4}
-.pick .who{font-size:12px;font-weight:700;color:var(--ok)}
-.pick .who small{display:block;font-weight:600;color:var(--muted);font-size:10.5px}
+.pick.mine{cursor:default;border-color:var(--kor-blue);background:#eef3fb;box-shadow:0 0 0 1px var(--kor-blue) inset}
 .pick .cnt{font-size:11px;font-weight:700;color:var(--kor-blue);margin-top:2px}
 .pick .names{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:6px}
 .nmtag{font-size:11px;background:#eef1f6;border-radius:999px;padding:2px 7px;color:var(--ink);font-weight:600;line-height:1.5}
@@ -80,8 +78,12 @@ header.top h1 span{color:var(--kor-red)}
 .editor input:focus{border-color:var(--kor-blue)}
 .editor button{font-size:14px;font-weight:700;border-radius:10px;padding:0 16px;cursor:pointer;border:none}
 .editor .confirm{background:var(--kor-blue);color:#fff}
+.editor .confirm:disabled{opacity:.6;cursor:default}
 .editor .cancel{background:#eee;color:var(--ink)}
+.editor .err{color:var(--kor-red);font-size:12px;margin:8px 2px 0}
 
 .note{font-size:11.5px;color:var(--muted);text-align:center;margin-top:6px}
 .footnote{font-size:12px;color:var(--muted);text-align:center;margin-top:24px;line-height:1.6}
 .empty{text-align:center;color:var(--muted);padding:40px 0;font-size:14px}
+.statusmsg{text-align:center;color:var(--muted);padding:40px 0;font-size:14px}
+.statusmsg.error{color:var(--kor-red)}

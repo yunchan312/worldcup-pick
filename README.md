@@ -1,101 +1,126 @@
-# ⚽ 2026 월드컵 승부 예측 (v2)
+# ⚽ 2026 월드컵 승부 예측 (v3)
 
-월드컵 **104경기 전체**를 대상으로 하는 승부 예측 웹사이트입니다.
+월드컵 **104경기 전체**를 대상으로 하는 승부 예측 웹사이트.
+**Vite + React + TypeScript** 프론트엔드가 **Supabase** API로 직접 CRUD 하며, 별도 백엔드 서버가 없다.
 
-- 각 경기 **킥오프 1시간 전**에 예측이 열립니다. 그 전에는 잠겨 있고 오픈까지 카운트다운이 표시됩니다.
-- 승 / 무 / 패 각각에 **여러 명이 참여**할 수 있고, 선택한 사람들의 이름(+스코어)이 모두 나열됩니다.
-- **한 번 한 선택은 변경되지 않습니다(기록 불변).** 같은 사람이 같은 항목을 다시 눌러도 기존 기록이 유지됩니다.
-- 같은 서버에 접속한 모두가 동일한 현황을 봅니다.
-- 저장소는 **PostgreSQL(영구)**. `DATABASE_URL` 환경변수가 없으면 로컬 파일로 동작(테스트용).
+- 각 경기 **킥오프 1시간 전**에 예측이 열리고 **킥오프와 함께 마감**된다.
+- 한 경기에는 **승 / 무 / 패 중 하나만** 선택할 수 있다(점수는 선택 입력).
+- **한 번 한 선택은 변경되지 않는다(기록 불변).**
+- 첫 진입에서 **이름**을 입력하면 그 이름으로 기록되고 **변경할 수 없다**. 이름은 **전역에서 unique**.
+- 같은 Supabase 프로젝트를 보는 모두가 **실시간**으로 동일한 현황을 본다.
+
+비즈니스 규칙(1시간 게이트·기록 불변·경기당 1표·이름 unique)은 모두 **Postgres 제약 + RLS 정책**으로
+강제된다. 프론트는 anon 키로 직접 `select`/`insert` 만 한다 — 서버 코드가 필요 없는 이유.
 
 ---
 
-## 1. 요구 사항
-- Node.js 18 이상 (`node -v`)
-- (배포 시) PostgreSQL 데이터베이스 1개 — 무료: Supabase, Neon 등
+## 1. 기술 스택
 
-## 2. 로컬에서 실행
+| 영역 | 사용 |
+|------|------|
+| 빌드/프론트 | Vite 5, React 18, TypeScript 5 |
+| 데이터 | `@tanstack/react-query` + `@supabase/supabase-js`, 실시간은 Supabase Realtime |
+| 검증 | `zod` (DB 응답 경계 검증) |
+| DB | Supabase (Postgres) — 모든 규칙을 RLS/제약으로 강제 |
+| 배포 | Vercel (프론트 정적 호스팅) + Supabase |
+
+## 2. 디렉터리 구조
+
+```
+worldcup-pick/
+├─ index.html              # Vite 엔트리
+├─ src/
+│  ├─ main.tsx             # QueryClientProvider + App 마운트
+│  ├─ App.tsx              # 이름 게이트 / 보드 분기, 필터·목록 조합
+│  ├─ lib/supabase.ts      # anon 클라이언트 (env 검증)
+│  ├─ types.ts             # Match/Pick/Team + zod 스키마
+│  ├─ hooks/               # usePlayer/useMatches/usePicks/usePlacePick/useClock
+│  ├─ components/          # NameGate, FilterBar, MatchCard, PickEditor, ParticipantChips
+│  ├─ utils/               # time.ts(시간), match.ts(필터·그룹핑)
+│  └─ styles.css
+├─ supabase/
+│  ├─ migrations/0001_init.sql   # 테이블·RLS·뷰·Realtime
+│  └─ seed/
+│     ├─ _raw.json          # 원본 일정 (openfootball, CC0)
+│     ├─ build.ts           # 원본 → matches 행 변환
+│     └─ seed.ts            # service-role 로 matches upsert
+├─ .env.example
+└─ vite.config.ts
+```
+
+## 3. 환경 변수
+
+`.env.example` 를 `.env` 로 복사해 채운다 (Supabase 대시보드 → Project Settings → API).
+
+| 변수 | 용도 | 노출 |
+|------|------|------|
+| `VITE_SUPABASE_URL` | 프론트 | 공개 가능 |
+| `VITE_SUPABASE_ANON_KEY` | 프론트 | 공개 가능 (보안은 RLS 가 담당) |
+| `SUPABASE_URL` | 시드 스크립트 | 서버 전용 |
+| `SUPABASE_SERVICE_ROLE_KEY` | 시드 스크립트 | **절대 커밋/노출 금지** |
+
+## 4. 데이터베이스 준비
+
+Supabase 프로젝트를 만든 뒤, 마이그레이션을 적용한다.
+
+- **방법 A — 대시보드**: `supabase/migrations/0001_init.sql` 내용을 SQL Editor 에 붙여넣고 실행.
+- **방법 B — Supabase CLI**:
+  ```bash
+  supabase link --project-ref <project-ref>
+  supabase db push
+  ```
+
+그다음 경기 데이터를 적재한다(원본 → 변환 → upsert):
 ```bash
-cd worldcup-pool
-npm install        # pg 등 의존성 설치 (최초 1회)
-node server.js     # http://localhost:3000
+pnpm seed        # .env 의 SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY 사용
 ```
-DATABASE_URL을 설정하지 않으면 `data/claims.json` 파일에 저장됩니다(테스트용).
-DB로 테스트하려면:
+성공하면 `matches` 104건이 적재된다. 재실행은 `id` 기준 upsert 라 기존 `picks` 를 보존한다.
+
+> Realtime: 마이그레이션이 `picks` 를 `supabase_realtime` 퍼블리케이션에 추가한다.
+> 대시보드 Database → Replication 에서 활성 상태인지 확인한다.
+
+## 5. 로컬 실행
+
 ```bash
-# Mac/Linux
-DATABASE_URL="postgres://...." node server.js
-# Windows(PowerShell)
-$env:DATABASE_URL="postgres://...."; node server.js
+pnpm install
+cp .env.example .env   # VITE_SUPABASE_* 채우기
+pnpm dev               # http://localhost:5173
 ```
 
-## 3. 사용법
-1. 이름 입력(브라우저에 저장)
-2. 상단 필터: 전체 / 🇰🇷대한민국 / 지금 가능 / 조별리그 / 토너먼트 / 조 선택(A~L)
-3. 열린 경기에서 승/무/패를 누르고 스코어(선택) 입력 후 확정
-4. 항목 아래에 참여자 명단이 칩으로 표시됨(내 이름은 파란색)
+기타 스크립트: `pnpm build`(타입체크+번들), `pnpm preview`, `pnpm lint`(`tsc -b`).
 
-## 4. 동작 규칙
-- 오픈 시점: `킥오프 − 1시간` (서버가 직접 판정)
-- 한 (경기, 항목, 이름) 조합은 한 번만 기록되고 **갱신되지 않음**
-- 시간은 한국시간(KST) 표시
+## 6. 동작 규칙 (DB 에서 강제)
 
-## 5. 디렉터리 구조
-```
-worldcup-pool/
-├─ server.js          # HTTP 서버 (정적 + 찜 API + 1시간 게이트)
-├─ db.js              # 저장소: DATABASE_URL 있으면 Postgres, 없으면 파일
-├─ build-data.js      # 원본 일정 → data/matches.json 변환기
-├─ package.json       # 의존성: pg
-├─ .gitignore
-├─ data/
-│  ├─ matches.json    # 104경기 데이터 (배포에 필요)
-│  └─ _raw.json       # 원본(openfootball, public domain)
-└─ public/
-   ├─ index.html / style.css / app.js
-```
-> `node_modules/`, `data/claims.json`은 .gitignore로 제외됩니다.
+| 규칙 | 강제 위치 |
+|------|-----------|
+| 오픈: 킥오프 − 1시간 / 마감: 킥오프 | `picks` INSERT 의 RLS `WITH CHECK` (matches.kickoff 참조) |
+| 기록 불변 | `picks`/`players` 에 UPDATE·DELETE 정책 미부여 |
+| 경기당 1표 | `UNIQUE(picks.match_id, picks.name)` |
+| 이름 unique | `players.name` PRIMARY KEY (+ `picks.name` FK) |
 
-## 6. API
-- `GET /api/state` → `{ now, openBeforeMs, matches, claims }`
-  - `claims[matchId][outcome]` = `[ { name, score, ts }, ... ]` (배열)
-- `POST /api/claim` `{ matchId, outcome("W"|"D"|"L"), name, score }`
-  - 1시간 전부터만 허용(403). 이미 기록된 (경기,항목,이름)이면 `inserted:false`로 무시(기존 유지).
+시간 표시는 KST. 카운트다운은 `server_time` 뷰로 클라이언트 시계 오차를 보정한다.
 
-## 7. 데이터베이스 만들기 (무료, 택1)
+## 7. 배포 (Vercel)
 
-### Supabase
-1. https://supabase.com → New project 생성(비밀번호 기억)
-2. 좌측 **Project Settings → Database → Connection string → URI** 복사
-3. 그 문자열이 `DATABASE_URL` 값입니다. (테이블은 서버가 처음 켜질 때 자동 생성)
+1. GitHub 에 푸시.
+2. Vercel → New Project → 저장소 연결. Framework Preset: **Vite** 자동 인식.
+3. Environment Variables 에 `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` 추가.
+4. Build Command `pnpm build` / Output `dist` (기본값) → Deploy.
+5. Supabase 프로젝트에 4번(마이그레이션·시드)이 적용돼 있어야 한다.
 
-### Neon
-1. https://neon.tech → New Project
-2. 대시보드의 **Connection string**(postgresql://...) 복사 → `DATABASE_URL`
+## 8. 데이터 갱신 (녹아웃 대진 확정 시)
 
-표(claims)는 `db.js`의 `init()`이 서버 시작 시 자동으로 만듭니다. 따로 SQL 실행할 필요 없습니다.
-
-## 8. 배포 (Render + DB)
-1. GitHub에 푸시
-2. Render → New → **Web Service** → 저장소 연결
-3. Region: Singapore / Branch: main / Build: `npm install` / **Start: `node server.js`** / Free
-4. **Environment → Add Environment Variable** 에 `DATABASE_URL` = 위에서 복사한 연결 문자열 추가 ← 중요
-5. Create Web Service → `https://<이름>.onrender.com` 링크 생성
-
-`DATABASE_URL`을 넣으면 무료 티어가 재시작·재배포돼도 선택 기록이 DB에 그대로 남습니다.
-
-## 9. 데이터 갱신
-녹아웃 대진이 채워지면 최신 원본으로 갱신:
 ```bash
-curl -L https://raw.githubusercontent.com/openfootball/worldcup.json/master/2026/worldcup.json -o data/_raw.json
-node build-data.js
-git add . && git commit -m "update data" && git push   # Render 자동 재배포
+curl -L https://raw.githubusercontent.com/openfootball/worldcup.json/master/2026/worldcup.json \
+  -o supabase/seed/_raw.json
+pnpm seed          # 변경분만 upsert, picks 보존
 ```
-특정 경기만 고치려면 `data/matches.json`에서 `team1.ko/team2.ko/kickoff`만 수정(`id`는 변경 금지, `kickoff`는 UTC).
 
-## 10. 문제 해결
-- DB 연결 실패: Render의 `DATABASE_URL` 값과 SSL(호스팅 PG는 SSL 필요, 코드에서 처리됨) 확인.
-- `git`/`node` 미설치: 각각 git-scm.com / nodejs.org 에서 설치 후 새 터미널.
-- 빌드 실패: Render **Logs** 확인, Start Command가 `node server.js`인지 점검.
+## 9. 보안 메모
+
+- anon 키는 클라이언트 노출이 정상이며 **모든 권한 통제는 RLS** 가 한다. 배포 전 RLS 정책이
+  의도대로 동작하는지(오픈 전 INSERT 거부, picks UPDATE/DELETE 거부) 직접 확인할 것.
+- 인증이 없어 이름은 곧 신원이다. localStorage 를 비우거나 다른 기기로 오면 본인 이름 재진입이
+  막힐 수 있다(이미 점유된 것으로 간주). 더 강한 보장이 필요하면 Supabase 익명 인증 도입을 검토.
 
 데이터 출처: openfootball/worldcup.json (public domain / CC0).
